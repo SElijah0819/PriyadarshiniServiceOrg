@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; margin: 20px; padding: 0; background: #f9f9f9; color: #333; }
+h1 { color: #2e7d32; }
+nav a { margin-right: 10px; text-decoration: none; color: #2e7d32; }
+#splash { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: #2e7d32; color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+#splash img { width: 100px; height: 100px; margin-bottom: 20px; }

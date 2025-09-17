@@ -1,0 +1,15 @@
+{
+  "name": "Priyadarshini Service Organisation",
+  "short_name": "PSO",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#2e7d32",
+  "theme_color": "#2e7d32",
+  "icons": [
+    {
+      "src": "app.jpg",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
